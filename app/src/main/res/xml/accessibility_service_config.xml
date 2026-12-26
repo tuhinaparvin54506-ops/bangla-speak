@@ -3,5 +3,4 @@
     android:accessibilityEventTypes="typeWindowContentChanged|typeViewClicked"
     android:accessibilityFeedbackType="feedbackGeneric"
     android:canRetrieveWindowContent="true"
-    android:description="বাংলায় স্ক্রিনের লেখা পড়ে শোনায়"
     android:notificationTimeout="100" />
